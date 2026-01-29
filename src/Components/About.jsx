@@ -52,7 +52,7 @@ const About = () => {
           viewport={{ once: true }}
         >
           {[
-            { value: "10+", label: "Projects" },
+            { value: "4+", label: "Projects" },
             { value: "MCA", label: "Cloud Computing" },
             { value: "Java", label: "Core Strength" },
             { value: "AWS", label: "Learning" },
