@@ -1,6 +1,6 @@
 const skills = [
-  "Java", "React", "Node.js", "MongoDB",
-  "MySQL", "AWS", "Tailwind CSS","Javascript"
+  "Java", "React.js", "Node.js","Express.js","MongoDB",
+  "MySQL", "AWS", "Tailwind CSS","Javascript","Git","Github","VS Code"
 ];
 
 const Skills = () => {
